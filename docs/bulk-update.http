@@ -1,0 +1,41 @@
+@baseUrl = http://localhost:8080/api/market-place
+
+### Bulk update items
+PUT {{baseUrl}}/items/bulk
+Content-Type: application/json
+
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "price": 2199.99,
+    "image": "https://example.com/iphone-15-pro.png",
+    "description": "Updated phone description"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24",
+    "price": 1899.99,
+    "image": "https://example.com/galaxy-s24.png",
+    "description": "Updated Android phone description"
+  }
+]
+
+### Bulk update categories
+PUT {{baseUrl}}/categories/bulk
+Content-Type: application/json
+
+[
+  {
+    "id": 1,
+    "name": "Electronics",
+    "description": "Updated electronics category",
+    "image": "https://example.com/electronics.png"
+  },
+  {
+    "id": 2,
+    "name": "Accessories",
+    "description": "Updated accessories category",
+    "image": "https://example.com/accessories.png"
+  }
+]
